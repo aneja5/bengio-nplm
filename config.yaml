@@ -1,0 +1,20 @@
+# config.yaml
+# Configuration for NPLM training
+
+# Model parameters
+model:
+  vocab_size: 5000        # Will be set automatically from data
+  embedding_dim: 50       # Word vector size
+  context_size: 4         # Number of previous words to use
+  hidden_dim: 100         # Hidden layer size
+
+# Training parameters  
+training:
+  batch_size: 64
+  num_epochs: 10
+  learning_rate: 0.001
+
+# Data parameters
+data:
+  max_vocab: 5000         # Maximum vocabulary size
+  train_split: 0.8        # 80% for training, 20% for validation
